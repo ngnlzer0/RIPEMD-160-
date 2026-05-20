@@ -167,7 +167,7 @@ public:
         std::stringstream ss;
         for (int i = 0; i < 5; ++i) {
             for (int j = 0; j < 4; ++j) {
-                ss << std::hex << std::setw(2) << std::setfill('0') 
+             RIPEMD-160   ss << std::hex << std::setw(2) << std::setfill('0') 
                    << ((h[i] >> (j * 8)) & 0xFF);
             }
         }
@@ -196,5 +196,5 @@ int main(int argc, char* argv[]) {
     std::cout << "Текст: \"" << input_text << "\"\n";
     std::cout << "Хеш:   " << hash << "\n";
 
-    return 0; // Успішне завершення
+    return 0;
 }
